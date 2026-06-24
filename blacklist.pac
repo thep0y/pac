@@ -28,6 +28,7 @@ var black_domains = {
   },
   co: {
     fleek: 1,
+    huggingface: 1,
   },
   com: {
     openai: 1,

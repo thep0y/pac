@@ -66,7 +66,6 @@ var black_domains = {
     discordapp: 1,
     midjourney: 1,
     cloudflare: 1,
-    googletagmanager: 1,
     stripe: 1,
     msn: 1,
     microsoftonline: 1,
@@ -94,7 +93,6 @@ var black_domains = {
     bootstrapcdn: 1,
     "copilot.microsoft": 1, // bing ai 改为 copilot 后的域名
     instagram: 1,
-    googlesyndication: 1,
     brave: 1,
     hostloc: 1,
     grok: 1,
@@ -129,6 +127,7 @@ var black_domains = {
     discord: 1,
   },
   goog: { usercontent: 1 },
+  google: { gemini: 1 },
   gov: {
     state: 1,
     usda: 1,

@@ -106,6 +106,7 @@ var black_domains = {
     tabbitbrowser: 1,
     tiktok: 1,
     tiktokcdn-us: 1,
+    tiktokcdn: 1,
   },
   community: {
     caddy: 1,

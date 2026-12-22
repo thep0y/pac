@@ -206,6 +206,10 @@ var black_domains = {
   to: {
     dev: 1,
   },
+  us: {
+    tiktokv: 1,
+    tiktokw: 1,
+  },
 };
 
 const wss = ["wss://sydney.bing.com"];

@@ -104,6 +104,7 @@ var black_domains = {
     bintray: 1,
     cdninstagram: 1,
     tabbitbrowser: 1,
+    tiktok: 1,
   },
   community: {
     caddy: 1,
